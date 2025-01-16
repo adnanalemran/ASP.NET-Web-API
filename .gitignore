@@ -33,7 +33,6 @@ publish/
 .idea/
 
 # Visual Studio Code files
-.vscode/
 
 # Packages
 *.nupkg
@@ -47,7 +46,6 @@ publish/
 **/certificates/
 
 # Local environment settings
-.env
 appsettings.Development.json
 
 # Logs
@@ -65,3 +63,4 @@ packages/
 node_modules/
 
 #
+config.bat
